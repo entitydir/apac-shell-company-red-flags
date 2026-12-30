@@ -1,0 +1,51 @@
+jurisdiction,building_name,indexed_suites_or_units,indexed_entities_count,max_entities_in_single_suite,resident_tcsp_suites,density_classification,entitydir_building_url
+HK,ZJ 300 300 LOCKHART RD,69,14778,12669,3,HIGH_SECRETARIAL_DENSITY,https://entitydir.com/hk/buildings/zj-300-300-lockhart-rd
+HK,CLOUD 111 TUNG CHAU ST TAI KOK TSUI,344,13495,3378,16,HIGH_SECRETARIAL_DENSITY,https://entitydir.com/hk/buildings/cloud-111-tung-chau-st-tai-kok-tsui
+HK,YAU LEE CTR 45 HOI YUEN RD,210,10878,2131,22,HIGH_SECRETARIAL_DENSITY,https://entitydir.com/hk/buildings/yau-lee-ctr-45-hoi-yuen-rd
+HK,BEVERLEY COMM CTR 87 105 CHATHAM RD SOUTH,321,10833,3075,23,HIGH_SECRETARIAL_DENSITY,https://entitydir.com/hk/buildings/beverley-comm-ctr-87-105-chatham-rd-south
+HK,CAPITAL 61 65 CHATHAM RD SOUTH,168,10798,829,2,HIGH_SECRETARIAL_DENSITY,https://entitydir.com/hk/buildings/capital-61-65-chatham-rd-south
+HK,LEE GARDEN ONE 33 HYSAN AVE,174,10653,6505,20,HIGH_SECRETARIAL_DENSITY,https://entitydir.com/hk/buildings/lee-garden-one-33-hysan-ave
+HK,BELGIAN BANK BLDG NOS 721 725 NATHAN RD MONGKOK,20,9833,3176,0,HIGH_SECRETARIAL_DENSITY,https://entitydir.com/hk/buildings/belgian-bank-bldg-nos-721-725-nathan-rd-mongkok
+HK,ASTORIA BLDG 34 ASHLEY RD,45,9280,5397,4,HIGH_SECRETARIAL_DENSITY,https://entitydir.com/hk/buildings/astoria-bldg-34-ashley-rd
+HK,HO KING COMM CTR 2 16 FA YUEN ST MONGKOK,221,8361,1145,3,HIGH_SECRETARIAL_DENSITY,https://entitydir.com/hk/buildings/ho-king-comm-ctr-2-16-fa-yuen-st-mongkok
+HK,LIVEN HOUSE 61 63 KING YIP ST,237,8212,5218,18,HIGH_SECRETARIAL_DENSITY,https://entitydir.com/hk/buildings/liven-house-61-63-king-yip-st
+HK,TOWER B NEW MANDARIN PLAZA 14 SCIENCE MUSEUM RD,54,8050,4976,6,HIGH_SECRETARIAL_DENSITY,https://entitydir.com/hk/buildings/tower-b-new-mandarin-plaza-14-science-museum-rd
+HK,CAMERON COMM CTR 458 468 HENNESSY RD,333,7759,3198,4,HIGH_SECRETARIAL_DENSITY,https://entitydir.com/hk/buildings/cameron-comm-ctr-458-468-hennessy-rd
+HK,BELGIAN BANK BLDG NOS 721 725 NATHAN RD,80,7088,2600,0,HIGH_SECRETARIAL_DENSITY,https://entitydir.com/hk/buildings/belgian-bank-bldg-nos-721-725-nathan-rd
+HK,KAI YUE COMM BLDG 2C ARGYLE ST MONGKOK,21,7025,6990,1,HIGH_SECRETARIAL_DENSITY,https://entitydir.com/hk/buildings/kai-yue-comm-bldg-2c-argyle-st-mongkok
+HK,STAR HOUSE 3 SALISBURY RD,432,6664,2219,35,HIGH_SECRETARIAL_DENSITY,https://entitydir.com/hk/buildings/star-house-3-salisbury-rd
+HK,EASEY COMM BLDG 253 261 HENNESSY RD WANCHAI,73,6410,4016,1,HIGH_SECRETARIAL_DENSITY,https://entitydir.com/hk/buildings/easey-comm-bldg-253-261-hennessy-rd-wanchai
+HK,HO KING COMM CTR 2 16 FAYUEN ST MONGKOK,78,6396,1933,0,HIGH_SECRETARIAL_DENSITY,https://entitydir.com/hk/buildings/ho-king-comm-ctr-2-16-fayuen-st-mongkok
+HK,HOOVER IND BLDG 26 38 KWAI CHEONG RD,137,6013,3483,0,HIGH_SECRETARIAL_DENSITY,https://entitydir.com/hk/buildings/hoover-ind-bldg-26-38-kwai-cheong-rd
+HK,HO KING COMM CTR 2 16 FA YUEN ST,244,5977,3018,14,HIGH_SECRETARIAL_DENSITY,https://entitydir.com/hk/buildings/ho-king-comm-ctr-2-16-fa-yuen-st
+HK,EASEY COMM BLDG 253 261 HENNESSY RD,83,5743,2409,16,HIGH_SECRETARIAL_DENSITY,https://entitydir.com/hk/buildings/easey-comm-bldg-253-261-hennessy-rd
+HK,MING SANG IND BLDG 19 21 HING YIP ST,44,5697,5585,2,HIGH_SECRETARIAL_DENSITY,https://entitydir.com/hk/buildings/ming-sang-ind-bldg-19-21-hing-yip-st
+HK,HO KING COMM CTR 2 16 FAYUEN ST,29,5334,4270,0,HIGH_SECRETARIAL_DENSITY,https://entitydir.com/hk/buildings/ho-king-comm-ctr-2-16-fayuen-st
+HK,BLOCK A EAST SUN IND CTR 16 SHING YIP ST,63,4783,2345,2,HIGH_SECRETARIAL_DENSITY,https://entitydir.com/hk/buildings/block-a-east-sun-ind-ctr-16-shing-yip-st
+HK,PETER LEUNG IND BLDG 103 WAI YIP ST,57,4684,4574,1,HIGH_SECRETARIAL_DENSITY,https://entitydir.com/hk/buildings/peter-leung-ind-bldg-103-wai-yip-st
+HK,WONG KING IND BLDG 2 4 TAI YAU ST,148,4656,986,7,HIGH_SECRETARIAL_DENSITY,https://entitydir.com/hk/buildings/wong-king-ind-bldg-2-4-tai-yau-st
+HK,WORLD TRUST TOWER 50 STANLEY ST CENTRAL,69,4561,3964,12,HIGH_SECRETARIAL_DENSITY,https://entitydir.com/hk/buildings/world-trust-tower-50-stanley-st-central
+HK,FRONT BLOCK MING SANG IND BLDG 19 HING YIP ST,9,4492,3715,2,HIGH_SECRETARIAL_DENSITY,https://entitydir.com/hk/buildings/front-block-ming-sang-ind-bldg-19-hing-yip-st
+HK,BANK AMERICA TOWER 12 HARCOURT RD CENTRAL,189,4408,3515,8,HIGH_SECRETARIAL_DENSITY,https://entitydir.com/hk/buildings/bank-america-tower-12-harcourt-rd-central
+HK,10F CKK COMM CTR NOS 289 295 HENNESSY RD,12,4357,4345,0,HIGH_SECRETARIAL_DENSITY,https://entitydir.com/hk/buildings/10f-ckk-comm-ctr-nos-289-295-hennessy-rd
+HK,KAI TAK FTY BLDG 99 KING FUK ST,5,4014,4009,0,HIGH_SECRETARIAL_DENSITY,https://entitydir.com/hk/buildings/kai-tak-fty-bldg-99-king-fuk-st
+HK,NEW CITY CTR 2 LEI YUE MUN RD,351,4001,2415,3,HIGH_SECRETARIAL_DENSITY,https://entitydir.com/hk/buildings/new-city-ctr-2-lei-yue-mun-rd
+HK,143 WAI YIP ST,271,3786,983,14,HIGH_SECRETARIAL_DENSITY,https://entitydir.com/hk/buildings/143-wai-yip-st
+HK,WONG KING IND BLDG 2 TAI YAU ST,148,3632,918,4,HIGH_SECRETARIAL_DENSITY,https://entitydir.com/hk/buildings/wong-king-ind-bldg-2-tai-yau-st
+HK,MEGA CUBE 8 WANG KWONG RD BAY,177,3625,1610,11,HIGH_SECRETARIAL_DENSITY,https://entitydir.com/hk/buildings/mega-cube-8-wang-kwong-rd-bay
+HK,CENTRAL PLAZA 18 HARBOUR RD,184,3621,1625,12,HIGH_SECRETARIAL_DENSITY,https://entitydir.com/hk/buildings/central-plaza-18-harbour-rd
+SG,INTERNATIONAL PLAZA,515,3962,,,HIGH_CORPORATE_CONCENTRATION,https://entitydir.com/sg/buildings/international-plaza
+SG,PAYA LEBAR SQUARE,271,3017,,,HIGH_CORPORATE_CONCENTRATION,https://entitydir.com/sg/buildings/paya-lebar-square
+SG,MIDVIEW CITY,426,1409,,,HIGH_CORPORATE_CONCENTRATION,https://entitydir.com/sg/buildings/midview-city
+SG,REPUBLIC PLAZA,92,1389,,,HIGH_CORPORATE_CONCENTRATION,https://entitydir.com/sg/buildings/republic-plaza
+SG,PENINSULA PLAZA,273,1383,,,HIGH_CORPORATE_CONCENTRATION,https://entitydir.com/sg/buildings/peninsula-plaza
+SG,HIGH STREET CENTRE,229,1163,,,HIGH_CORPORATE_CONCENTRATION,https://entitydir.com/sg/buildings/high-street-centre
+SG,CITY HOUSE,34,969,,,HIGH_CORPORATE_CONCENTRATION,https://entitydir.com/sg/buildings/city-house
+SG,SINGAPORE BUSINESS FEDERATION CENTER,99,968,,,HIGH_CORPORATE_CONCENTRATION,https://entitydir.com/sg/buildings/singapore-business-federation-center
+SG,CAPITAL TOWER,25,930,,,HIGH_CORPORATE_CONCENTRATION,https://entitydir.com/sg/buildings/capital-tower
+SG,PEOPLE'S PARK CENTRE,320,911,,,HIGH_CORPORATE_CONCENTRATION,https://entitydir.com/sg/buildings/people-s-park-centre
+SG,VISION EXCHANGE,199,877,,,HIGH_CORPORATE_CONCENTRATION,https://entitydir.com/sg/buildings/vision-exchange
+SG,VERTEX,327,828,,,HIGH_CORPORATE_CONCENTRATION,https://entitydir.com/sg/buildings/vertex
+SG,UBI TECHPARK,378,821,,,HIGH_CORPORATE_CONCENTRATION,https://entitydir.com/sg/buildings/ubi-techpark
+SG,THE PLAZA,202,771,,,HIGH_CORPORATE_CONCENTRATION,https://entitydir.com/sg/buildings/the-plaza
+SG,GOLDEN MILE TOWER,191,763,,,HIGH_CORPORATE_CONCENTRATION,https://entitydir.com/sg/buildings/golden-mile-tower
